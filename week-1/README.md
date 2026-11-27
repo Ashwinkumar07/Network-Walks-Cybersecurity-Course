@@ -16,7 +16,7 @@ For the first week of my Networkwalks cybersecurity internship, I set up Kali Li
 
 I verified that the virtual machine booted to the Kali Linux desktop.
 
-![Kali Linux 2026.3 running in Oracle VirtualBox](kali-linux-virtualbox.png)
+![Kali Linux 2026.3 running in Oracle VirtualBox](kali-linux-virtualbox.jpg)
 
 ## Next steps
 
