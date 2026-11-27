@@ -23,4 +23,4 @@ The accompanying project notes record one responding host during the lab exercis
 
 Published by [Ashwinkumar07](https://github.com/Ashwinkumar07).
 
-Original Week 2 report by Nanthini G B, shared with permission.
+Original Week 2 report by Ashwin kuamar.
