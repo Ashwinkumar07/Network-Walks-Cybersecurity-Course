@@ -26,4 +26,4 @@ I verified that the virtual machine booted to the Kali Linux desktop.
 
 ## Portfolio
 
-GitHub portfolio by [Ashwinkumar07](https://github.com/Ashwinkumar07).
+GitHub portfolio by [Ashwin Kumar](https://github.com/Ashwinkumar07).
