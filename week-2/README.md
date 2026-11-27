@@ -24,3 +24,5 @@ The accompanying project notes record one responding host during the lab exercis
 Published by [Ashwinkumar07](https://github.com/Ashwinkumar07).
 
 Original Week 2 report by Ashwin kuamar.
+
+[Download the original Week 2 report](Pentesting_Report_W2-PM1_W2-PM5.docx.pdf).
