@@ -25,4 +25,4 @@ Published by [Ashwin Kumar](https://github.com/Ashwinkumar07).
 
 Original Week 2 report by Ashwin Kumar.
 
-[Download the original Week 2 report](Pentesting_Report_W2-PM1_W2-PM5.docx.pdf).
+[Download the Week 2 report](Pentesting_Report_W2-PM1_W2-PM5.docx.pdf).
